@@ -9,7 +9,7 @@ O painel no computador recebe os comandos do celular. Para testar só a posiçã
 | Aparelho | Arquivo | Primeiro passo |
 | --- | --- | --- |
 | PC com Windows de 64 bits | [Pulso v0.14 · EXE](https://github.com/Mychell83/Pulso-download/releases/download/v0.14-windows/Pulso_V0.14_x64.exe) | Abra o arquivo no PC e siga a instalação do painel. Confira as orientações do painel sobre o controle virtual. |
-| Celular com Android 7 ou posterior | [Pulso v0.17 Beta · APK](https://github.com/Mychell83/Pulso-download/raw/refs/heads/main/downloads/Pulso_V0.17.apk) | Abra o APK no celular, confira a origem e siga as instruções do Android. Depois, abra **Pulso**. |
+| Celular com Android 7 ou posterior | [Pulso v0.17 Beta · APK](https://github.com/Mychell83/Pulso-download/releases/download/v0.17-android/Pulso_V0.17.apk) | Abra o APK no celular, confira a origem e siga as instruções do Android. Depois, abra **Pulso**. |
 
 Se você estiver na página de uma versão do GitHub, abra **Assets** e escolha o arquivo com a extensão correspondente ao seu aparelho. Os arquivos chamados *Source code* contêm o material do repositório.
 

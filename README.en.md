@@ -9,7 +9,7 @@ Pulso turns your phone into a touchscreen gamepad. Install the Windows receiver 
 | Device | Download | What to open |
 | --- | --- | --- |
 | Windows, 64-bit | [Pulso 0.14 · EXE](https://github.com/Mychell83/Pulso-download/releases/download/v0.14-windows/Pulso_V0.14_x64.exe) | The receiver on your PC |
-| Android 7 or later | [Pulso 0.17 Beta · APK](https://github.com/Mychell83/Pulso-download/raw/refs/heads/main/downloads/Pulso_V0.17.apk) | Pulso on your phone |
+| Android 7 or later | [Pulso 0.17 Beta · APK](https://github.com/Mychell83/Pulso-download/releases/download/v0.17-android/Pulso_V0.17.apk) | Pulso on your phone |
 
 <details>
 <summary><strong>On a PC? Scan to download the Android app.</strong></summary>

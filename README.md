@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/Mychell83/Pulso-download/releases/download/v0.14-windows/Pulso_V0.14_x64.exe"><img src="assets/windows.png" width="325" alt="Baixar painel para Windows x64 v0.14 em EXE"></a>
   &nbsp;
-  <a href="https://github.com/Mychell83/Pulso-download/raw/refs/heads/main/downloads/Pulso_V0.17.apk"><img src="assets/android.png" width="325" alt="Baixar Pulso para Android v0.17 Beta em APK"></a>
+  <a href="https://github.com/Mychell83/Pulso-download/releases/download/v0.17-android/Pulso_V0.17.apk"><img src="assets/android.png" width="325" alt="Baixar Pulso para Android v0.17 Beta em APK"></a>
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@
 <td>
 <strong>No PC</strong>, baixe e abra o <a href="https://github.com/Mychell83/Pulso-download/releases/download/v0.14-windows/Pulso_V0.14_x64.exe">painel para Windows de 64 bits</a>.<br><br>
 <strong>Está no PC?</strong> Aponte a câmera do celular para o QR Code. O GitHub vai abrir no celular. Toque em <strong>Baixar para Android</strong>.<br><br>
-<strong>Já está no celular?</strong> <a href="https://github.com/Mychell83/Pulso-download/raw/refs/heads/main/downloads/Pulso_V0.17.apk">Baixe o Pulso 0.17 Beta em APK</a> para Android 7 ou superior.<br><br>
+<strong>Já está no celular?</strong> <a href="https://github.com/Mychell83/Pulso-download/releases/download/v0.17-android/Pulso_V0.17.apk">Baixe o Pulso 0.17 Beta em APK</a> para Android 7 ou superior.<br><br>
 Para experimentar os botões agora, escolha <strong>Testar sem computador</strong>.
 </td>
 </tr>

@@ -6,7 +6,7 @@ O painel do Windows e o controle do Android recebem atualizações separadas. É
 
 ## Android · v0.17 Beta
 
-[Baixar Pulso 0.17 Beta em APK](https://github.com/Mychell83/Pulso-download/raw/refs/heads/main/downloads/Pulso_V0.17.apk) · [Versão anterior 0.16](https://github.com/Mychell83/Pulso-download/releases/tag/v0.16-android)
+[Baixar Pulso 0.17 Beta em APK](https://github.com/Mychell83/Pulso-download/releases/download/v0.17-android/Pulso_V0.17.apk) · [Notas da versão](https://github.com/Mychell83/Pulso-download/releases/tag/v0.17-android) · [Versão anterior 0.16](https://github.com/Mychell83/Pulso-download/releases/tag/v0.16-android)
 
 - O aplicativo aparece como **Pulso** na tela do Android.
 - O tutorial tem três etapas e pode ser pulado ou reaberto em **Ajustes**.
