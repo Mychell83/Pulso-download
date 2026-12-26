@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/Mychell83/Pulso-download/releases/download/v0.14-windows/Pulso_V0.14_x64.exe"><img src="assets/windows.png" width="325" alt="Baixar painel para Windows x64 v0.14 em EXE"></a>
   &nbsp;
-  <a href="https://github.com/Mychell83/Pulso-download/releases/download/v0.16-android/Pulso_Lab_V0.16.apk"><img src="assets/android.png" width="325" alt="Baixar Pulso Lab para Android v0.16 Beta em APK"></a>
+  <a href="https://github.com/Mychell83/Pulso-download/raw/refs/heads/main/downloads/Pulso_V0.17.apk"><img src="assets/android.png" width="325" alt="Baixar Pulso para Android v0.17 Beta em APK"></a>
 </p>
 
 <p align="center">
@@ -26,35 +26,48 @@
 <table>
 <tr>
 <td align="center" width="220">
-<a href="https://github.com/Mychell83/Pulso-download/releases/download/v0.16-android/Pulso_Lab_V0.16.apk"><img src="assets/qr-android.png" width="184" alt="QR Code de download do APK do Pulso Lab 0.16 Beta"></a><br>
-<sub>Android 7+ · APK de teste</sub>
+<a href="https://github.com/Mychell83/Pulso-download#readme-ov-file"><img src="assets/qr-android.png" width="184" alt="QR Code para abrir o repositório do Pulso no celular"></a><br>
+<sub>Do PC para o celular</sub>
 </td>
 <td>
 <strong>No PC</strong>, baixe e abra o <a href="https://github.com/Mychell83/Pulso-download/releases/download/v0.14-windows/Pulso_V0.14_x64.exe">painel para Windows de 64 bits</a>.<br><br>
-<strong>No celular</strong>, use a câmera para ler o QR Code ao lado ou toque em <a href="https://github.com/Mychell83/Pulso-download/releases/download/v0.16-android/Pulso_Lab_V0.16.apk">baixar o APK</a>. Após instalar, procure <strong>Pulso Lab</strong>.<br><br>
+<strong>Está no PC?</strong> Aponte a câmera do celular para o QR Code. O GitHub vai abrir no celular. Toque em <strong>Baixar para Android</strong>.<br><br>
+<strong>Já está no celular?</strong> <a href="https://github.com/Mychell83/Pulso-download/raw/refs/heads/main/downloads/Pulso_V0.17.apk">Baixe o Pulso 0.17 Beta em APK</a> para Android 7 ou superior.<br><br>
 Para experimentar os botões agora, escolha <strong>Testar sem computador</strong>.
 </td>
 </tr>
 </table>
 
-> O QR Code desta página baixa o aplicativo. Para **conectar ao computador**, leia o código que aparece no painel do Windows.
+> O QR Code desta página abre o repositório. Para **conectar o celular ao PC**, use o código que aparece no painel do Windows.
 
 ## Da tela do celular ao jogo
 
 ![O Android envia os comandos por Wi-Fi ou pela ancoragem USB ao painel no Windows.](assets/conexao.png)
 
 1. **Escolha a conexão no painel.** No Wi-Fi, coloque os dois aparelhos na mesma rede. Para usar o cabo, ative a ancoragem USB no Android e escolha a rede USB no painel.
-2. **Abra o Pulso Lab.** Toque em **Conectar ao computador → Ler QR Code**. Aponte para o código do painel ou digite o endereço e o PIN atuais.
+2. **Abra o Pulso.** Toque em **Conectar ao computador → Ler QR Code**. Aponte para o código do painel ou digite o endereço e o PIN atuais.
 3. **Teste os comandos.** Mova um analógico e veja se o painel acompanha. Solte os botões, ative o controle para jogos e abra um jogo compatível.
 
 [Ver o passo a passo de instalação](guias/instalacao.md) · [Resolver problemas de conexão](guias/ajuda.md)
+
+## Novidades no Android · 0.17 Beta
+
+O **Pulso Lab** agora se chama **Pulso**. Você pode pular os primeiros passos e rever o tutorial em **Ajustes**. A central de ajuda funciona mesmo sem internet.
+
+<p align="center">
+  <a href="guias/galeria.md"><img src="assets/app/inicio.png" width="29%" alt="Início com atalhos para conectar ou testar o controle"></a>
+  <a href="guias/galeria.md"><img src="assets/app/tutorial.png" width="29%" alt="Etapa de escolha entre Wi-Fi e cabo USB"></a>
+  <a href="guias/galeria.md"><img src="assets/app/ajuda.png" width="29%" alt="Ajuda offline com busca por assunto"></a>
+</p>
+
+[Ver todas as mudanças e conferir o arquivo →](guias/versoes.md)
 
 ## Um controle do seu jeito
 
 <p align="center">
   <a href="guias/galeria.md"><img src="assets/app/original.png" width="48%" alt="Estilo Original com botões em relevo"></a>
   <a href="guias/galeria.md"><img src="assets/app/neon.png" width="48%" alt="Estilo Neon com contornos luminosos"></a>
-  <br><sub>Original e Neon · Prévias do Pulso Lab 0.16 em ambiente de teste</sub>
+  <br><sub>Original e Neon · Prévias do controle em ambiente de teste</sub>
 </p>
 
 <details>
@@ -67,7 +80,7 @@ Toques simulados no estilo Neon. Para repetir no celular, abra **Controle**, esc
 </details>
 
 - **Monte seu perfil.** Escolha entre [seis estilos de controle](guias/galeria.md), ajuste as cores, reposicione os botões e calibre cada analógico.
-- **Personalize os menus.** Em **Ajustes → Plano de fundo**, use uma das cinco artes ou uma foto da galeria. Ajuste a opacidade e confira a prévia antes de aplicar.
+- **Personalize os menus.** Em **Ajustes → Plano de fundo**, use uma das cinco artes ou uma foto da galeria. Ajuste o enquadramento da foto e a opacidade e confira a prévia antes de aplicar.
 - **Volte ao seu PC.** Em **Conexão**, toque na estrela ao lado de um computador recente para fixá-lo no início.
 
 ## Dúvidas rápidas
@@ -80,16 +93,16 @@ Sim. Se o celular estiver no Wi-Fi do mesmo roteador, o PC pode continuar conect
 </details>
 
 <details>
-<summary><strong>O Pulso Lab substitui meu aplicativo anterior?</strong></summary>
+<summary><strong>O Pulso substitui meu aplicativo anterior?</strong></summary>
 
-Os dois podem ficar instalados juntos e guardam seus dados separadamente. Para levar seus perfis ao Lab, use **Ajustes → Gerenciar e exportar perfis** no app anterior e importe o backup no Lab.
+A versão 0.17 usa o mesmo identificador e certificado do **Pulso Lab 0.16**. Exporte seus perfis por precaução e instale o APK por cima, sem desinstalar. Se você ainda usa a 0.15, os dois aplicativos podem aparecer juntos. Transfira os perfis em **Ajustes → Gerenciar e exportar perfis**.
 
 </details>
 
 <details>
 <summary><strong>Por que as versões do PC e do Android são diferentes?</strong></summary>
 
-Cada aplicativo recebe atualizações próprias. A combinação publicada é o painel 0.14 e o Pulso Lab 0.16 Beta. Veja os [nomes dos arquivos, versões e códigos de verificação](guias/versoes.md).
+Cada aplicativo recebe atualizações próprias. A combinação publicada é o painel 0.14 e o Pulso 0.17 Beta. Veja os [nomes dos arquivos, versões e códigos de verificação](guias/versoes.md).
 
 </details>
 

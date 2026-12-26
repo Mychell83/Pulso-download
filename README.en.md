@@ -9,25 +9,25 @@ Pulso turns your phone into a touchscreen gamepad. Install the Windows receiver 
 | Device | Download | What to open |
 | --- | --- | --- |
 | Windows, 64-bit | [Pulso 0.14 · EXE](https://github.com/Mychell83/Pulso-download/releases/download/v0.14-windows/Pulso_V0.14_x64.exe) | The receiver on your PC |
-| Android 7 or later | [Pulso Lab 0.16 Beta · APK](https://github.com/Mychell83/Pulso-download/releases/download/v0.16-android/Pulso_Lab_V0.16.apk) | Pulso Lab on your phone |
+| Android 7 or later | [Pulso 0.17 Beta · APK](https://github.com/Mychell83/Pulso-download/raw/refs/heads/main/downloads/Pulso_V0.17.apk) | Pulso on your phone |
 
 <details>
 <summary><strong>On a PC? Scan to download the Android app.</strong></summary>
 
-<img src="assets/qr-android.png" width="200" alt="QR code linking directly to the Android 0.16 Beta APK">
+<img src="assets/qr-android.png" width="200" alt="QR code for the Pulso GitHub repository">
 
-This code downloads the APK. To pair your phone, scan the separate QR code in the Windows receiver.
+Scan this code with your phone camera to open this repository. Tap **Baixar para Android** for the current APK. To pair your phone, scan the separate QR code in the Windows receiver.
 
 </details>
 
-Pulso Lab is a test build. It can run alongside the previous Pulso app and stores its own settings. The public release is marked Beta and the app may display **0.16 Alpha**. The Windows and Android apps have independent version numbers.
+Pulso 0.17 Beta updates Pulso Lab 0.16 in place. Back up your profiles before installing. The app now appears as **Pulso** and includes an optional walkthrough, searchable offline help, photo positioning and vibration duration settings. The Windows and Android apps have independent version numbers.
 
 ## Connect and play
 
 The controls below use the Portuguese labels shown in the app.
 
 1. **Open the Windows receiver.** For Wi-Fi, use the same local network on both devices. The PC can use Ethernet. For USB, connect a data cable, turn on USB tethering in Android settings, then select the USB network in the receiver.
-2. **Launch Pulso Lab.** Choose **Conectar ao computador → Ler QR Code** and scan the code on the PC. You can also enter the address and PIN shown in the receiver.
+2. **Launch Pulso.** Choose **Conectar ao computador → Ler QR Code** and scan the code on the PC. You can also enter the address and PIN shown in the receiver.
 3. **Test the controls.** Move a stick and watch the receiver. Release all buttons, activate the gamepad for games on the PC, then start a game that supports Xbox-style controllers.
 
 To try the layout without connecting, tap **Testar sem computador**. If the receiver responds but the game does not, press **Win + R**, enter `joy.cpl` and check the controller in Windows.

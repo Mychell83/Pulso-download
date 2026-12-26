@@ -1,8 +1,8 @@
 [← Pulso](../README.md) · [Instalação](instalacao.md) · [Ajuda](ajuda.md)
 
-# Privacidade no Pulso Lab 0.16
+# Privacidade no Pulso 0.17
 
-O aplicativo Android funciona sem cadastro. Esta página explica o que a versão 0.16 guarda no aparelho e o que ela envia ao painel Windows durante o uso.
+O aplicativo Android funciona sem cadastro. Esta página explica o que a versão 0.17 guarda no aparelho e o que ela envia ao painel Windows durante o uso.
 
 ## Durante o jogo
 

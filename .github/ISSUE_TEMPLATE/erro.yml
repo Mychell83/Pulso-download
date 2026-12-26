@@ -23,7 +23,7 @@ body:
     id: versions
     attributes:
       label: Quais versões você usa?
-      placeholder: "Exemplo — Pulso Lab 0.16, painel 0.14, Android 13 e Windows 11"
+      placeholder: "Exemplo — Pulso 0.17, painel 0.14, Android 13 e Windows 11"
   - type: dropdown
     id: connection
     attributes:

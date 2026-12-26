@@ -10,7 +10,7 @@ Abra **Testar sem computador** e mova os dois analógicos. Se o problema acontec
 
 ## O QR Code não conecta
 
-Se a câmera abriu o download do APK, você leu o código desta página. Abra o painel no PC. No Pulso Lab, escolha **Conectar ao computador → Ler QR Code** e aponte para a tela do painel.
+Se a câmera abriu o GitHub, você leu o código desta página. Abra o painel no PC. No Pulso, escolha **Conectar ao computador → Ler QR Code** e aponte para a tela do painel.
 
 - **Wi-Fi** — confira se o celular e o PC estão na mesma rede. Uma rede de visitantes pode impedir a comunicação entre os aparelhos.
 - **USB** — ative a ancoragem USB antes de selecionar o endereço no painel. Se a opção estiver desativada, teste outro cabo de dados.
@@ -32,7 +32,7 @@ Compare a mesma ação no Wi-Fi e no USB. Se a demora aparecer só no Wi-Fi, tes
 
 ## Instalei o APK e meus perfis não aparecem
 
-O aplicativo 0.16 se chama **Pulso Lab** e usa dados próprios. Abra a versão anterior do Pulso, exporte os perfis em **Ajustes → Gerenciar e exportar perfis** e importe o arquivo no Lab. Confira o resultado antes de remover o app anterior.
+A 0.17 atualiza o Pulso Lab 0.16. Se você usava o Pulso 0.15, o Android pode mostrar dois ícones com o mesmo nome. Abra o app antigo, exporte os perfis em **Ajustes → Gerenciar e exportar perfis** e importe o arquivo no novo. Confira os perfis antes de remover a versão anterior.
 
 ## A vibração não funciona
 

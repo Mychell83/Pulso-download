@@ -1,8 +1,8 @@
 [← Pulso](../README.md) · [Instalação](instalacao.md) · [Ajuda](ajuda.md)
 
-# Conheça o Pulso Lab
+# Conheça o Pulso
 
-Estas prévias foram geradas a partir da interface da versão 0.16 em um ambiente de teste com toques simulados. Fontes, espaços e proporções podem variar no seu celular. Toque em uma imagem para ampliá-la.
+As prévias dos menus mostram o Pulso 0.17 Beta. As imagens dos controles e da conexão vêm da versão 0.16. Geramos as prévias em ambiente de teste com toques simulados. Fontes e proporções podem variar no seu celular.
 
 ## Do primeiro toque à personalização
 
@@ -17,6 +17,16 @@ Estas prévias foram geradas a partir da interface da versão 0.16 em um ambient
 **Conexão**. Escolha a rede, leia o código exibido no painel ou use a entrada manual. O endereço mostrado na prévia é apenas um exemplo.
 
 **Plano de fundo**. Escolha uma arte ou foto, mova o controle de opacidade e toque em **Ver no início**. Volte à edição e toque em **Aplicar** para salvar. A foto fica nos menus e não cobre os comandos do jogo.
+
+## Ajuda e primeiros passos
+
+<p align="center">
+  <img src="../assets/app/tutorial.png" width="31%" alt="Como usar a ancoragem USB">
+  <img src="../assets/app/ajustes.png" width="31%" alt="Tela de ajustes com paleta de cores e acesso à ajuda">
+  <img src="../assets/app/ajuda.png" width="31%" alt="Central de ajuda com busca offline">
+</p>
+
+Abra **Ajustes → Rever primeiros passos** para repetir o tutorial. Para resolver uma dúvida sem sair do aplicativo, abra **Ajuda** na tela inicial e busque por termos como USB, PIN ou vibração.
 
 ## Seis estilos de controle
 

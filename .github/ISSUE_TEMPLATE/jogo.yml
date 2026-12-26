@@ -30,7 +30,7 @@ body:
     id: setup
     attributes:
       label: Quais versões você usou?
-      placeholder: "Exemplo — Pulso Lab 0.16, painel 0.14 e Windows 11"
+      placeholder: "Exemplo — Pulso 0.17, painel 0.14 e Windows 11"
     validations:
       required: true
   - type: dropdown
