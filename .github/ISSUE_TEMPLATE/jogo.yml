@@ -1,0 +1,53 @@
+name: Compartilhar um teste de jogo
+description: Conte se um jogo reconheceu o controle e quais comandos você conseguiu usar.
+title: "[Jogo] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use o nome do jogo no título. Um resultado descreve uma configuração e pode variar em outros computadores.
+        O relato será público. Oculte seu PIN, QR Code, endereço de rede e dados de conta.
+  - type: input
+    id: game
+    attributes:
+      label: Qual jogo e edição você testou?
+      placeholder: "Nome do jogo, edição e versão, se souber"
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Qual foi o resultado?
+      options:
+        - O jogo reconheceu o controle e consegui jogar
+        - Funcionou com limitações
+        - O Windows reconheceu o controle, mas o jogo não
+        - O controle não apareceu no Windows
+        - Não consegui concluir o teste
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Quais versões você usou?
+      placeholder: "Exemplo — Pulso Lab 0.16, painel 0.14 e Windows 11"
+    validations:
+      required: true
+  - type: dropdown
+    id: link
+    attributes:
+      label: Como o celular estava conectado?
+      options:
+        - Wi-Fi
+        - USB
+        - Testei os dois
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: O que funcionou e o que faltou?
+      description: "Inclua a loja ou plataforma, os comandos testados e qualquer configuração que precisou alterar."
+      placeholder: "Exemplo — O analógico e os botões funcionaram, mas o gatilho direito não respondeu."
+    validations:
+      required: true

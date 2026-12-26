@@ -20,6 +20,12 @@ Esta compilação de teste aparece como **Pulso Lab**. Pode coexistir com o Puls
 
 O painel recebe os comandos pela rede local ou pela ancoragem USB. Use o teste do painel para conferir os botões antes de ativar o controle para jogos.
 
+## Como saber se estou na versão correta?
+
+No Android, abra **Ajustes → Sobre**. A versão 0.16 usa o nome Pulso Lab. No GitHub, procure a publicação marcada como **v0.16-android** e o arquivo **Pulso_Lab_V0.16.apk**. Para o PC, escolha **v0.14-windows** e **Pulso_V0.14_x64.exe**.
+
+Como cada plataforma tem sua própria publicação, o selo *Latest* pode aparecer apenas no Windows. Os botões na [página principal](../README.md) levam diretamente ao arquivo de cada aparelho.
+
 ## Conferência dos arquivos
 
 Estes são os valores SHA-256 informados pelo GitHub para os arquivos desta publicação. Se você calcular o SHA-256 do arquivo baixado, o resultado deve coincidir com a linha correspondente.

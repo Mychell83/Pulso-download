@@ -10,6 +10,8 @@ Abra **Testar sem computador** e mova os dois analógicos. Se o problema acontec
 
 ## O QR Code não conecta
 
+Se a câmera abriu o download do APK, você leu o código desta página. Abra o painel no PC. No Pulso Lab, escolha **Conectar ao computador → Ler QR Code** e aponte para a tela do painel.
+
 - **Wi-Fi** — confira se o celular e o PC estão na mesma rede. Uma rede de visitantes pode impedir a comunicação entre os aparelhos.
 - **USB** — ative a ancoragem USB antes de selecionar o endereço no painel. Se a opção estiver desativada, teste outro cabo de dados.
 - **Câmera** — se preferir não usá-la, informe o endereço completo e o PIN que aparecem no painel.
@@ -28,6 +30,10 @@ Observe a latência na aba **Conexão**. A medida mostra o tempo de ida e volta 
 
 Compare a mesma ação no Wi-Fi e no USB. Se a demora aparecer só no Wi-Fi, teste mais perto do roteador. Se aparecer nos dois, compare com o teste local do aplicativo.
 
+## Instalei o APK e meus perfis não aparecem
+
+O aplicativo 0.16 se chama **Pulso Lab** e usa dados próprios. Abra a versão anterior do Pulso, exporte os perfis em **Ajustes → Gerenciar e exportar perfis** e importe o arquivo no Lab. Confira o resultado antes de remover o app anterior.
+
 ## A vibração não funciona
 
 Confira os ajustes de toque e vibração do Android e use **Testar vibração** nas preferências do controle. A resposta ao toque depende do aparelho. O teste não comprova que o motor vibrou fisicamente.
@@ -38,6 +44,6 @@ O plano de fundo escolhido em **Ajustes** aparece nos menus. O controle usa o es
 
 ## Ainda precisa de ajuda?
 
-[Relate o problema no GitHub](https://github.com/Mychell83/Pulso-download/issues/new/choose). Informe as versões do app e do painel, o tipo de conexão e a etapa em que o erro surgiu.
+[Relate o problema no GitHub](https://github.com/Mychell83/Pulso-download/issues/new?template=erro.yml). Informe as versões do app e do painel, o tipo de conexão e a etapa em que o erro surgiu.
 
 **Os relatos são públicos.** Oculte QR Codes, PINs, endereços de rede, contas, fotos pessoais e nomes de usuário antes de anexar uma captura.

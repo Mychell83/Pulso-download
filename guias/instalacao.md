@@ -15,6 +15,15 @@ Se você estiver na página de uma versão do GitHub, abra **Assets** e escolha 
 
 > Já usa o Pulso anterior? O Lab tem armazenamento independente. Se quiser levar seus perfis para ele, exporte o backup no app anterior e importe no Lab em **Ajustes → Gerenciar e exportar perfis**. O fundo da galeria fica no aparelho e não acompanha os perfis.
 
+<details>
+<summary><strong>Estou no PC e quero baixar o aplicativo no celular</strong></summary>
+
+<img src="../assets/qr-android.png" width="200" alt="QR Code para baixar o APK Android 0.16 Beta">
+
+Abra a câmera do celular e aponte para a imagem. O código leva ao APK no GitHub. Para conectar, abra o Pulso Lab e leia o outro código, exibido no painel Windows.
+
+</details>
+
 ## 2. Escolha a conexão
 
 ### Wi-Fi
@@ -39,4 +48,4 @@ Mova os analógicos, pressione os botões e confira o resultado no painel. Solte
 
 O painel precisa permanecer em execução. Para liberar espaço na tela, minimize a janela. Para voltar, procure o ícone do Pulso perto do relógio do Windows.
 
-[Consultar a solução de problemas →](ajuda.md)
+[Ver as telas do app](galeria.md) · [Resolver um problema](ajuda.md) · [Privacidade e dados locais](privacidade.md)
