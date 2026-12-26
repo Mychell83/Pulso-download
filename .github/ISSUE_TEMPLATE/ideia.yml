@@ -1,0 +1,28 @@
+name: Sugerir uma melhoria
+description: Compartilhe uma ideia para facilitar o uso do Pulso.
+title: "[Ideia] "
+body:
+  - type: markdown
+    attributes:
+      value: "Este relato é público. Não inclua dados pessoais, QR Codes, PINs ou endereços de rede."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Qual parte você quer melhorar?
+      options:
+        - Controle e personalização
+        - Painel do Windows
+        - Instalação e conexão
+        - Acessibilidade
+        - Outra
+  - type: textarea
+    id: need
+    attributes:
+      label: O que você gostaria de conseguir fazer?
+      placeholder: "Exemplo — Quero alternar entre dois perfis sem sair da partida."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Como você imagina essa função?

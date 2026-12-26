@@ -1,0 +1,47 @@
+name: Relatar um problema
+description: Informe o que aconteceu no controle, na conexão ou no painel.
+title: "[Erro] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar a testar o Pulso. Este relato ficará público.
+        Remova QR Codes, PINs, IPs, dados pessoais e fotos privadas das capturas.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Onde aconteceu?
+      options:
+        - Aplicativo Android
+        - Painel do Windows
+        - Conexão entre celular e PC
+        - Dentro de um jogo
+        - Download ou instalação
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Quais versões você usa?
+      placeholder: "Exemplo — Pulso Lab 0.16, painel 0.14, Android 13 e Windows 11"
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Qual conexão você usou?
+      options:
+        - Wi-Fi
+        - USB
+        - As duas
+        - Teste local ou sem conexão
+  - type: textarea
+    id: steps
+    attributes:
+      label: Como podemos reproduzir o problema?
+      placeholder: "Conte o que você abriu, em que tocou e o que aconteceu."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: O que deveria ter acontecido?
+      placeholder: "Se apareceu uma mensagem de erro, copie apenas a parte que descreve o problema."
